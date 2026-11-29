@@ -558,3 +558,16 @@ npm start      # compila a WebAPI com o Maven e sobe a IDE em http://localhost:4
 O link **BNF OO2**, no cabeçalho da IDE, abre `bnf.html`: a BNF acima em texto puro, com as produções novas ou alteradas marcadas com `(*)`. O nome dessas produções leva ao código Java que as implementa, em formato raw, no GitHub. O texto fica em `WebUI/src/bnf/oo2-bnf.txt` e a lista nome → arquivo em `WebUI/src/bnf/BnfPage.tsx`; ao mudar a gramática, atualize os dois.
 
 No GitHub Pages (workflow `.github/workflows/docs.yml`), a IDE é publicada em `<site>/ide/` e a BNF em `<site>/ide/bnf.html`, e os links raw apontam para o commit publicado.
+
+## Créditos do repositório base
+
+Este projeto parte do repositório da disciplina ([AugustoSampaio/PLP](https://github.com/AugustoSampaio/PLP)), baseado no trabalho da equipe:
+
+- Luana Martins (lms7@cin.ufpe.br)
+- Marcel Rebouças (mscr@cin.ufpe.br)
+- Renato Oliveira (ros3@cin.ufpe.br)
+
+A IDE web (`WebUI`) foi desenvolvida por:
+
+- Matheus Andrade (mvtna@cin.ufpe.br)
+- Uanderson Silva (urfs@cin.ufpe.br)
